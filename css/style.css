@@ -1,0 +1,70 @@
+/* === Styles for body and text === */
+body {
+    background-color: #dedede;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    font-size: 32px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 28px;
+}
+
+p, li {
+    font-size: 20px;
+    text-align: center;
+}
+
+a {
+    color: #000;
+    text-decoration: none;
+}
+
+/* === Images inside divs === */
+div img {
+    width: 150px;
+    height: 150px;
+    display: block;
+    margin: auto;
+    object-fit: cover;
+}
+
+/* === Div container layout (mobile-first) === */
+div {
+    display: inline-block;
+    width: 100%; /* عمود واحد على الموبايل */
+    margin: 5px;
+    padding: 2px;
+    box-sizing: border-box;
+    vertical-align: top;
+}
+
+/* === Media Query #1: Tablet view (≥772px) === */
+@media all and (min-width: 772px) {
+    div {
+        width: 45%; /* div بعرض 45% */
+        margin: 8px;
+    }
+
+    div img {
+        width: 100%;
+        height: auto;
+        max-height: 30vh; /* لا تزيد عن 30% من ارتفاع الشاشة */
+    }
+}
+
+/* === Media Query #2: Large Screen view (≥998px) === */
+@media all and (min-width: 998px) {
+    div {
+        width: 30%; /* div بعرض 30% */
+        margin: 10px;
+    }
+
+    div img {
+        max-height: 30vh;
+    }
+}
